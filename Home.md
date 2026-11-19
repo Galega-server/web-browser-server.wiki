@@ -1,0 +1,2 @@
+Это документация!
+1. Скачайте мой браузер по ссылке: [для windows,](https://github.com/Galega-server/web-browser-server/actions/runs/44492021953/artifacts/14513028429) [для Linux (rpm, deb)](https://github.com/Galega-server/web-browser-server/actions/runs/44492021953/artifacts/14514040482)
